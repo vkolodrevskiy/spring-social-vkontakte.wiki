@@ -19,7 +19,7 @@ Dependency:
         <dependency>
             <groupId>org.springframework.social</groupId>
             <artifactId>spring-social-vkontakte</artifactId>
-            <version>1.1.0.BUILD-SNAPSHOT</version>
+            <version>2.0.0.BUILD-SNAPSHOT</version>
         </dependency>
 </dependencies>
 ```
