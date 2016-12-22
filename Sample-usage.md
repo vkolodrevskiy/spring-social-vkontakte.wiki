@@ -1,4 +1,4 @@
-To show sample usage I forked https://github.com/SpringSource/spring-social-samples
+To show sample usage https://github.com/SpringSource/spring-social-samples was forked.
 
 Added usage of **spring-social-vkontakte** to:
 
