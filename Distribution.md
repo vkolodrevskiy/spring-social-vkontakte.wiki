@@ -1,4 +1,5 @@
-To use it with Maven. Add to `pom.xml`
+### Maven
+Add to `pom.xml`
 
 Repository:
 ```xml
@@ -22,4 +23,17 @@ Dependency:
             <version>2.0.0.BUILD-SNAPSHOT</version>
         </dependency>
 </dependencies>
+```
+### Gradle
+Add to `build.gradle`
+
+Repository:
+```groovy
+repositories {
+  maven { url 'http://fugru.com/archiva/repository/snapshots' }
+}
+```
+Dependency:
+```groovy
+compile "org.springframework.social:spring-social-vkontakte:2.0.0.BUILD-SNAPSHOT"
 ```
