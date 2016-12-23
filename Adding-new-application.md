@@ -27,4 +27,4 @@ You also need to add to your `/etc/hosts` (`c:\Windows\System32\drivers\etc\host
 
 So when you will be testing your application locally do not forget to go to `http://something.com` instead of `http://localhost`.
 
-To view list of application managed by you go to http://vk.com/apps?act=settings
+To view list of application managed by you go to https://vk.com/apps?act=manage
